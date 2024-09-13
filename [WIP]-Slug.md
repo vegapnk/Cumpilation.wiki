@@ -8,6 +8,21 @@ This slug has mostly negative effects, outlined below.
 
 Due to the use of WastePacks, you need Biotech for it. 
 
+## Philosophy / Idea
+
+Slug is meant to introduce a new way to deal with Wastepacks. 
+As a new mechanic, they can be turned into drugs (see below) that give a pawn a different cum-type. 
+
+This cum-type produces negative effects in it's partners, such as negative thoughts and other penalties. 
+
+Thus, the player has different options: 
+
+- Find raiders / other victims that will get slug pils or slug-cum 
+- Take a mood hit and spread the issues out over the colony 
+- "Throw away" pawns and animals as toxic dumps
+
+To not be too easy, Pawns participating in this will be getting (low to medium) amounts of toxic buildup. 
+
 ## Getting Slug(ged) 
 
 There are two ways to get `Slugged`:
@@ -29,4 +44,5 @@ Cumflation as normal
 *Ingestion* (e.g. oral and anal sex) will lead to toxic buildup, determined by the fluid amount. 
 
 *Stuffing* will make pawns move quicker, and upon death they explode with a toxic cloud and fire. 
+Only Masochists and Pyromaniacs like to be stuffed with Slug. 
 
